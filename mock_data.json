@@ -1,0 +1,100 @@
+{
+  "status": "success",
+  "message": "Dashboard data fetched successfully",
+  "timestamp": "2026-03-18T09:42:15Z",
+  "data": {
+    "currency": "USD",
+    "total_balance": 27432.85,
+    "monthly_change": {
+      "value": 6.8,
+      "unit": "percent",
+      "direction": "up"
+    },
+    "income": 8450.00,
+    "expense": 5215.40,
+    "weekly_spending": [142.30, 189.75, 96.20, 241.90, 178.45, 223.10, 157.80],
+    "ai_insight": "Your discretionary spending rose 11% this week, mainly from dining and ride-sharing. If you keep transport under $120 next week, you are on track to save an extra $280 this month.",
+    "transactions": [
+      {
+        "id": "txn_8f1c9a21",
+        "title": "Salary - March",
+        "amount": 6200.00,
+        "type": "income",
+        "category": "salary",
+        "date": "2026-03-01"
+      },
+      {
+        "id": "txn_53d2b4f8",
+        "title": "Freelance Project Payment",
+        "amount": 1350.00,
+        "type": "income",
+        "category": "freelance",
+        "date": "2026-03-07"
+      },
+      {
+        "id": "txn_7a6e1d44",
+        "title": "Apartment Rent",
+        "amount": 1850.00,
+        "type": "expense",
+        "category": "housing",
+        "date": "2026-03-03"
+      },
+      {
+        "id": "txn_1bd8c930",
+        "title": "Whole Foods Market",
+        "amount": 126.45,
+        "type": "expense",
+        "category": "groceries",
+        "date": "2026-03-12"
+      },
+      {
+        "id": "txn_a2c4f771",
+        "title": "Electric + Water Bill",
+        "amount": 89.30,
+        "type": "expense",
+        "category": "utilities",
+        "date": "2026-03-10"
+      },
+      {
+        "id": "txn_9c73e5b2",
+        "title": "Ride-share",
+        "amount": 42.70,
+        "type": "expense",
+        "category": "transport",
+        "date": "2026-03-14"
+      },
+      {
+        "id": "txn_6de0a98f",
+        "title": "Dinner - Nori Sushi",
+        "amount": 58.20,
+        "type": "expense",
+        "category": "dining",
+        "date": "2026-03-15"
+      },
+      {
+        "id": "txn_4ab1d6e3",
+        "title": "Health Insurance",
+        "amount": 210.00,
+        "type": "expense",
+        "category": "insurance",
+        "date": "2026-03-05"
+      },
+      {
+        "id": "txn_bf09c247",
+        "title": "Dividend Payout",
+        "amount": 42.50,
+        "type": "income",
+        "category": "investment",
+        "date": "2026-03-11"
+      },
+      {
+        "id": "txn_d3e8a115",
+        "title": "Cashback Reward",
+        "amount": 15.80,
+        "type": "income",
+        "category": "rewards",
+        "date": "2026-03-16"
+      }
+    ]
+  }
+}
